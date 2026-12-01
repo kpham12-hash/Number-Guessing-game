@@ -4,19 +4,19 @@
   <meta charset="UTF-8">
   <title>Number Guessing Game</title>
   <!-- Load PyScript -->
-  <link rel="stylesheet" href="https://pyscript.net">
-  <script type="module" src="https://pyscript.net"></script>
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.2/core.css">
+  <script type="module" src="https://pyscript.net/releases/2025.7.2/core.js"></script>
 </head>
 <body>
   <h1>Guess the Number</h1>
   
   <!-- The 'terminal' attribute creates an interactive console for input() and print() -->
-  <script type="py" terminal>
+  <script type="py" terminal worker>
   import random
 
   attempts = 0
   
-  guess = random.randint(0, 100)
+  guess = random.randint(1, 100)
   
   attempts += 1
   
