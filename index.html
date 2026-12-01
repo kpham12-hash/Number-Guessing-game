@@ -21,7 +21,7 @@
   attempts += 1
   
   print("I'm thinking of a number between 1 and 100. ")
-  guessed_number = int(input("Can you guess what number is? "))
+  guessed_number = int(await input("Can you guess what number is? "))
   
   while guessed_number != guess:
       if guessed_number > guess:
@@ -32,7 +32,7 @@
   
       attempts += 1
   
-      guessed_number = int(input("Try again: "))
+      guessed_number = int(await input("Try again: "))
   
   else:
       print("You guessed the right number.")
